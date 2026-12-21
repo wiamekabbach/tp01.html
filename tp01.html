@@ -6,36 +6,38 @@
   <title>Document</title>
 </head>
 <body>
-  <h1>FORMULAIRE D'INSCRIPTION</h1>
+<header aria-controls="red">
+  <h1> FORMULAIRE D'INSCRIPTION</h1>
+</header>
   <nav>
-  <form >
-    <label for="NAME">Nom   </label>
-    <input id="NAME" type="text" required>
+  <form action="authentification.php" method="post">
+        <label for="NAME">Nom :  </label><br><br>
+        <input id="NAME" type="text" required>
     <br><br>
-    <label for="NAME">Prénome  </label>
-    <input id="prénome" type="text" required>
+        <label for="NAME">Prénome : </label><br><br>
+        <input id="prénome" type="text" required>
     <br><br>
-    <label for="Email"> Email  </label>
-    <input id="email" type="text" required>
+        <label for="Email"> Email : </label><br><br>
+        <input id="email" type="email" name="email">
     <br><br>
-    <label for="NAME">CNI </label>
-    <input id="prénome" type="text" required>
+        <label for="NAME">CNI :</label><br><br>
+        <input id="JA208173" type="text" >
     <br><br>
     
-        <label>Mot de passe :</label>
+        <label>Mot de passe :</label><br><br>
         <input type="password" required>
         <br><br>
 
-        <label>Date de naissance :</label>
+        <label>Date de naissance :</label><br><br>
         <input type="date">
         <br><br>
 
-        <label>Genre :</label>
+        <label>Genre :</label><br><br>
         <input type="radio" name="genre" value="homme"> Homme
         <input type="radio" name="genre" value="femme"> Femme
         <br><br>
 
-        <label>Ville :</label>
+        <label>Ville :</label><br><br>
         <select>
             <option>GUELMIM</option>
             <option>TIZNIT</option>
@@ -44,7 +46,7 @@
         <br><br>
 
         <button type="submit">Envoyer</button>
-        <button type="reset">Effacer</button>
+       
 
   </form>
   </nav>

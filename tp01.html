@@ -7,19 +7,46 @@
 </head>
 <body>
   <h1>FORMULAIRE D'INSCRIPTION</h1>
+  <nav>
   <form >
-    <label for="NAME">Nom  <br>  </label>
+    <label for="NAME">Nom   </label>
     <input id="NAME" type="text" required>
     <br><br>
-    <label for="NAME">Prénome  <br></label>
+    <label for="NAME">Prénome  </label>
     <input id="prénome" type="text" required>
     <br><br>
-    <label for="Email"> Email  <br></label>
+    <label for="Email"> Email  </label>
     <input id="email" type="text" required>
     <br><br>
-    <label for="NAME">Prénome  <br></label>
+    <label for="NAME">CNI </label>
     <input id="prénome" type="text" required>
+    <br><br>
+    
+        <label>Mot de passe :</label>
+        <input type="password" required>
+        <br><br>
+
+        <label>Date de naissance :</label>
+        <input type="date">
+        <br><br>
+
+        <label>Genre :</label>
+        <input type="radio" name="genre" value="homme"> Homme
+        <input type="radio" name="genre" value="femme"> Femme
+        <br><br>
+
+        <label>Ville :</label>
+        <select>
+            <option>GUELMIM</option>
+            <option>TIZNIT</option>
+            <option>AGADIR</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Envoyer</button>
+        <button type="reset">Effacer</button>
+
   </form>
-  
+  </nav>
 </body>
 </html>
